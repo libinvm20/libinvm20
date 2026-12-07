@@ -1,10 +1,10 @@
 <!-- Profile README for @libinvm20 -->
 
 <h1 align="center">Hi, I'm Libin V M 👋</h1>
-<h3 align="center">Developer • Builder • Open-source Enthusiast</h3>
+<h3 align="center">Developer • Founder at LykCloud • Builder of developer tools</h3>
 
 <p align="center">
-  I build practical software, automation tools, APIs, bots, and experiments — from web applications to system-level utilities.
+  I build developer-focused products across AI APIs, cloud infrastructure, automation, Discord integrations, and web tools.
 </p>
 
 <p align="center">
@@ -18,37 +18,67 @@
 
 ---
 
-## About me
+## About
 
-- 🇮🇳 Based in India.
-- 🛠️ Interested in building useful tools and turning ideas into working projects.
-- 🌐 I work across web development, backend services, APIs, automation, and infrastructure.
-- 🤖 Exploring AI-powered applications, Discord bots, and developer utilities.
-- 🧩 I enjoy experimenting with networking, Linux, firmware, and Windows tooling.
-- 📬 Contact: **[lykcloud@dr.com](mailto:lykcloud@dr.com)**
+- Founder and builder at **[LykCloud](https://lykcloud.com)**.
+- Building practical products for developers, creators, and online communities.
+- Interested in AI systems, APIs, cloud platforms, automation, and full-stack development.
+- 📬 Contact: [lykcloud@dr.com](mailto:lykcloud@dr.com)
 
-## Featured projects
+## Projects
 
-A selection of public repositories and projects from my GitHub:
+### [ShiftAPI](https://shiftapi.qzz.io)
+**All-in-one AI Models API · by [LykCloud Pvt Ltd](https://lykcloud.com)**
 
-| Project | What it does |
-| --- | --- |
-| [PicGenV](https://github.com/libinvm20/PicGenV) | AI image-generation project. |
-| [DomainForge](https://github.com/libinvm20/DomainForge) | Manage and organize subdomains directly from Discord. |
-| [AnoUpload](https://github.com/libinvm20/AnoUpload) | Anonymous file uploader using GitHub as cloud storage. |
-| [TopPast](https://github.com/libinvm20/TopPast) | Anonymous pastebin built around GitHub cloud storage. |
-| [Minolink](https://github.com/libinvm20/Minolink) | URL shortener built with Node.js and MongoDB. |
-| [TL-WR840N](https://github.com/libinvm20/TL-WR840N) | Custom Padavan firmware work for TP-Link router hardware. |
-| [is-a.bot](https://github.com/libinvm20/is-a.bot) | Contributions to the `.is-a.bot` subdomain project. |
-| [multi-audio](https://github.com/libinvm20/multi-audio) | Windows multi-output audio utility (in development). |
-| [music-remote](https://github.com/libinvm20/music-remote) | Project for controlling music playback remotely. |
-| [pvt-call](https://github.com/libinvm20/pvt-call) | Private calling project. |
-| [slipdelete](https://github.com/libinvm20/slipdelete) | Utility project for file/data cleanup. |
-| [portfolio-libin](https://github.com/libinvm20/portfolio-libin) | Personal portfolio website. |
+Access 15+ AI models through one unified API — including Flux, Gemini Nano Banana, Seedream, text-to-speech, translation, and more. Simple integration through a single RapidAPI key, with plans starting at $0/month.
 
-> These are selected highlights. Visit the repositories tab for the full list of public projects.
+[![Website](https://img.shields.io/badge/Website-shiftapi.qzz.io-635BFF?style=flat-square)](https://shiftapi.qzz.io)
+[![API](https://img.shields.io/badge/API-RapidAPI-1677FF?style=flat-square)](https://shiftapi.qzz.io)
 
-## Areas I work with
+### [LykCloud](https://lykcloud.com)
+**Cloud & AI Company**
+
+The company behind ShiftAPI. LykCloud focuses on developer-first cloud infrastructure, self-hosted documentation, technical guides, and hosting tools.
+
+[![Company](https://img.shields.io/badge/Company-LykCloud-111827?style=flat-square)](https://lykcloud.com)
+
+### [MineNotify](https://minenotify.xi.to/)
+**Live Minecraft Discord Server Panel**
+
+A self-updating Discord panel that displays your server icon, colored MOTD, player count, and ping as a rendered card, with a 24-hour player activity graph underneath — no dashboard required.
+
+[![Website](https://img.shields.io/badge/Website-MineNotify-5865F2?style=flat-square)](https://minenotify.xi.to/)
+[![Discord](https://img.shields.io/badge/Platform-Discord-5865F2?style=flat-square)](https://minenotify.xi.to/)
+
+### [DomainForge](https://github.com/libinvm20/DomainForge)
+**Cloudflare Subdomain Management Through Discord**
+
+Create, manage, and organize Cloudflare subdomains directly from a Discord server — without needing a separate dashboard.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/libinvm20/DomainForge)
+[![Discord](https://img.shields.io/badge/Integration-Discord-5865F2?style=flat-square)](https://github.com/libinvm20/DomainForge)
+[![Cloudflare](https://img.shields.io/badge/Platform-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/libinvm20/DomainForge)
+
+### [Minolink](https://minolink.us.kg/)
+**Simple & Free URL Shortener**
+
+A Node.js and MongoDB-powered URL shortener that turns long URLs into short, easy-to-share links.
+
+[![Website](https://img.shields.io/badge/Website-Minolink-16A34A?style=flat-square)](https://minolink.us.kg/)
+[![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://minolink.us.kg/)
+[![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://minolink.us.kg/)
+
+### [AnoUpload](https://github.com/libinvm20/AnoUpload)
+**Anonymous File Uploads**
+
+An anonymous file uploader powered by GitHub cloud storage. Upload a file and get a shareable link — no account required and no tracking.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/libinvm20/AnoUpload)
+[![GitHub API](https://img.shields.io/badge/Storage-GitHub%20API-181717?style=flat-square&logo=github)](https://github.com/libinvm20/AnoUpload)
+
+---
+
+## Technology & interests
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222" alt="JavaScript" />
@@ -56,18 +86,16 @@ A selection of public repositories and projects from my GitHub:
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" alt="Node.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=fff" alt="Rust" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff" alt="Git" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=fff" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff" alt="Git" />
 </p>
 
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=libinvm20&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=libinvm20&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=libinvm20&layout=compact&hide_border=true" alt="Top languages" />
 </p>
 
@@ -79,10 +107,10 @@ A selection of public repositories and projects from my GitHub:
 
 <p align="center">
   <a href="https://github.com/libinvm20"><img src="https://img.shields.io/badge/GitHub-libinvm20-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="mailto:lykcloud@dr.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.youtube.com/c/legendyt4k"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://lykcloud.com"><img src="https://img.shields.io/badge/Company-LykCloud-111827?style=for-the-badge" alt="LykCloud" /></a>
+  <a href="mailto:lykcloud@dr.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-<p align="center"><i>Build. Experiment. Improve. Repeat.</i></p>
+<p align="center"><i>Build useful things. Make technology accessible. Keep improving.</i></p>
